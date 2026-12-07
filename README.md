@@ -25,17 +25,21 @@ The Card Advisor backend is a separate Cloudflare Worker — see the `miles-trac
 
 ## Lounge Benefits Refresh — 7 December 2026
 
-Updated the lounge table for confirmed 2026 changes:
+Updated the lounge table for 2026 changes and MileLion's latest lounge guide:
 
-- UOB Visa Infinite Metal Card: 12 DragonPass visits with 1 guest allowance, effective 1 June 2026.
-- StanChart Priority Banking VI: 2 visits below S$200K AUM and 6 visits at S$200K AUM or above, revised July 2026.
+- UOB Visa Infinite Metal Card: 12 DragonPass visits per membership year from 1 June 2026. Guests use the cardholder's visits; there is no separate free guest allowance.
+- StanChart Priority Banking VI: 2 visits below S$200K AUM and 6 at or above S$200K; Priority Private customers (AUM ≥S$1.5M) retain 24 visits, but guests use visits from 1 July 2026.
+- AMEX Platinum Charge: updated to one guest in MileLion's 2026 guide.
+- OCBC Premier Visa Infinite and supplementary OCBC VOYAGE: MileLion reports guest sharing in practice despite the terms and conditions; the app marks this as reported rather than issuer-confirmed.
 
 The lounge tab also flags that Priority Pass chargeable visits and guest fees rise from US$35 to US$38 from 6 January 2027. Citi and UOB publish 1 January 2027 as the effective date, while Priority Pass itself says 6 January.
 
 Sources:
 
 - [Priority Pass fee increase and Singapore card implications](https://milelion.com/2026/12/02/priority-pass-raising-visit-fees-to-us38-from-january-2027-removing-unlimited-visits-for-paid-memberships/)
-- [Credit card lounge benefits guide](https://milelion.com/credit-cards/credit-card-lounge-benefits/)
+- [2026 credit card lounge benefits guide](https://milelion.com/2026/08/31/best-credit-cards-for-airport-lounge-access/)
+- [UOB Visa Infinite Metal lounge change](https://milelion.com/2026/05/03/psa-uob-visa-infinite-metal-card-losing-unlimited-lounge-access-from-1-june/)
+- [Standard Chartered Priority Banking lounge changes](https://milelion.com/2026/05/29/standard-chartered-cuts-priority-banking-lounge-visits-removes-priority-private-guest-benefit/)
 
 ## November 2026 Data Refresh
 
