@@ -517,6 +517,7 @@
 
   <!-- Lounge Benefits Tab -->
   <div id="tab-lounge" style="display:none">
+    <p style="color:var(--text2);font-size:0.88rem;margin-bottom:0.8rem;padding:0.7rem;border:1px solid var(--border);border-radius:8px;"><strong>Updated 7 December 2026:</strong> UOB Visa Infinite Metal Card is now shown with 12 annual DragonPass visits (effective 1 June 2026). StanChart Priority Banking VI is shown as 2–6 visits by AUM. Priority Pass chargeable visits and guests rise to US$38 from 6 January 2027 (Citi and UOB may apply the increase from 1 January).</p>
     <p style="color:var(--text2);font-size:0.88rem;margin-bottom:0.8rem;">🛋️ Add the lounge cards you own to filter results. Toggle <strong>Show only my cards</strong> to see only your cards.</p>
     <div class="my-cards-bar">
       <label class="toggle-label"><input type="checkbox" id="lounge-my-cards-toggle" onchange="toggleLoungeMyCardsFilter()"> Show only my cards</label>
@@ -1376,7 +1377,7 @@ const LOUNGE_DATA = [
   { card: "Citi Prestige Card",                bank: "Citi",      network: "Priority Pass",  principal: "12",            tracking: "CY",    guestShare: true,  supp: null,             notes: "" },
   { card: "OCBC VOYAGE",                       bank: "OCBC",      network: "DragonPass",     principal: "∞",             tracking: "—",     guestShare: false, supp: "2 CY",           notes: "Supp cannot share visits" },
   { card: "HSBC Visa Infinite",                bank: "HSBC",      network: "LoungeKey",      principal: "∞",             tracking: "—",     guestShare: true,  supp: "∞ (max 5)",      notes: "" },
-  { card: "UOB Visa Infinite Metal Card",      bank: "UOB",       network: "DragonPass",     principal: "∞ + 1 guest",   tracking: "—",     guestShare: true,  supp: null,             notes: "4-hr cooldown policy" },
+  { card: "UOB Visa Infinite Metal Card",      bank: "UOB",       network: "DragonPass",     principal: "12 + 1 guest",  tracking: "MY",    guestShare: true,  supp: null,             notes: "Effective 1 Jun 2026; 4-hr cooldown policy" },
   { card: "AMEX Platinum Charge",              bank: "AMEX",      network: "Multiple",       principal: "∞ + 1-2 guests",tracking: "—",     guestShare: true,  supp: "8 CY PP (max 1)",notes: "PP, Plaza Premium, AMEX & Centurion Lounges" },
   // Income ≥ S$500K
   { card: "DCS Imperium",                      bank: "DCS",       network: "DragonPass",     principal: "6",             tracking: "CY",    guestShare: false, supp: null,             notes: "" },
@@ -1389,7 +1390,7 @@ const LOUNGE_DATA = [
   // Priority Banking
   { card: "Maybank Premier World Mastercard",  bank: "Maybank",   network: "Plaza Premium",  principal: "2",             tracking: "CY",    guestShare: true,  supp: null,             notes: "" },
   { card: "OCBC Premier Visa Infinite",        bank: "OCBC",      network: "DragonPass",     principal: "2",             tracking: "MY",    guestShare: false, supp: null,             notes: "" },
-  { card: "StanChart Priority Banking VI",     bank: "StanChart", network: "Priority Pass",  principal: "2–12",          tracking: "MY",    guestShare: true,  supp: null,             notes: "2 visits (AUM < S$200K), 12 (AUM ≥ S$200K)" },
+  { card: "StanChart Priority Banking VI",     bank: "StanChart", network: "Priority Pass",  principal: "2–6",           tracking: "MY",    guestShare: true,  supp: null,             notes: "2 visits (AUM < S$200K), 6 (AUM ≥ S$200K); revised Jul 2026" },
   { card: "HSBC Premier Mastercard",           bank: "HSBC",      network: "Priority Pass",  principal: "∞",             tracking: "—",     guestShare: true,  supp: "∞ (max 3)",      notes: "" },
 ];
 

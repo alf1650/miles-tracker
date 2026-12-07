@@ -23,6 +23,20 @@ index.html          # Main application (HTML/CSS/JS, self-contained)
 
 The Card Advisor backend is a separate Cloudflare Worker — see the `miles-tracker-worker/` directory in the parent repo.
 
+## Lounge Benefits Refresh — 7 December 2026
+
+Updated the lounge table for confirmed 2026 changes:
+
+- UOB Visa Infinite Metal Card: 12 DragonPass visits with 1 guest allowance, effective 1 June 2026.
+- StanChart Priority Banking VI: 2 visits below S$200K AUM and 6 visits at S$200K AUM or above, revised July 2026.
+
+The lounge tab also flags that Priority Pass chargeable visits and guest fees rise from US$35 to US$38 from 6 January 2027. Citi and UOB publish 1 January 2027 as the effective date, while Priority Pass itself says 6 January.
+
+Sources:
+
+- [Priority Pass fee increase and Singapore card implications](https://milelion.com/2026/12/02/priority-pass-raising-visit-fees-to-us38-from-january-2027-removing-unlimited-visits-for-paid-memberships/)
+- [Credit card lounge benefits guide](https://milelion.com/credit-cards/credit-card-lounge-benefits/)
+
 ## November 2026 Data Refresh
 
 Checked MileLion on **7 November 2026**. Its category guide and the stored guide snapshot still show **8 October 2026**; newer articles and AMEX's issuer pages provide the following updates:
