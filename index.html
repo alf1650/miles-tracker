@@ -107,6 +107,7 @@
   .bank-Maybank { background: #fef9c3; color: #854d0e; }
   .bank-BOC { background: #fce7f3; color: #9d174d; }
   .bank-Chocolate { background: #fef3c7; color: #92400e; }
+  .bank-Trust { background: #dbeafe; color: #1e40af; }
   .bank-KrisFlyer { background: #e0f2fe; color: #0369a1; }
   .bank-DCS { background: #ede9fe; color: #6d28d9; }
   .bank-Mari { background: #fce7f3; color: #be185d; }
@@ -578,7 +579,8 @@
 
   <div class="source-note">
     Data sourced from <a href="https://milelion.com/credit-cards/guide/" target="_blank" rel="noopener">The MileLion's Credit Card Guide</a> (guide dated 8 October 2026).
-    Tracker refreshed: 7 November 2026, including subsequent updates for
+    Tracker refreshed: 27 December 2026, including
+    <a href="https://milelion.com/2026/12/19/amaze-is-dead-what-now/" target="_blank" rel="noopener">Amaze's shutdown and alternatives</a>,
     <a href="https://milelion.com/2026/11/03/amex-krisflyer-credit-card-increases-earn-rates-to-1-3-mpd/" target="_blank" rel="noopener">AMEX KrisFlyer</a>,
     <a href="https://milelion.com/2026/11/02/nerfed-amex-krisflyer-ascend-boosts-earn-rate-to-1-5-mpd-but-removes-hilton-free-night-voucher/" target="_blank" rel="noopener">AMEX Ascend/PPS</a>,
     <a href="https://milelion.com/2026/09/29/dbs-vantage-card-cuts-local-earn-rates-to-1-4-mpd-adds-free-limo-rides-and-annual-fee-waiver/" target="_blank" rel="noopener">DBS Vantage</a>, and
@@ -605,7 +607,7 @@ const MCC_DATA = [
   { code: "5641", desc: "Children's and Infant's Wear Stores", categories: ["Groceries/Supermarket"] },
 
   // Shopping (Offline)
-  { code: "5311", desc: "Department Stores", categories: ["Shopping", "Online Transactions", "Amaze"] },
+  { code: "5311", desc: "Department Stores", categories: ["Shopping", "Online Transactions"] },
   { code: "5611", desc: "Men & Boy's Clothing and Accessories Stores", categories: ["Shopping"] },
   { code: "5621", desc: "Women's Ready-to-Wear Stores", categories: ["Shopping"] },
   { code: "5631", desc: "Women's Accessory and Specialty Stores", categories: ["Shopping"] },
@@ -1090,7 +1092,6 @@ const MCC_DATA = [
 // ============================================================
 const DATA = [
   // ===== LOCAL GENERAL SPENDING =====
-  {card:"Amaze + Citi Rewards", bank:"Citi", category:"Local General Spending", mpd:4, cap:"S$1K/s.month", remarks:"1% admin fee (min S$0.50). Excludes travel and mobile wallet"},
   {card:"StanChart Beyond Card", bank:"StanChart", category:"Local General Spending", mpd:2, cap:"No cap", remarks:"Regular: 1.5 mpd, PB: 2 mpd, PP: 2 mpd (up to 2 mpd)"},
   {card:"HSBC Premier Mastercard", bank:"HSBC", category:"Local General Spending", mpd:1.68, cap:"No cap", remarks:""},
   {card:"Citi ULTIMA Card", bank:"Citi", category:"Local General Spending", mpd:1.6, cap:"No cap", remarks:""},
@@ -1105,6 +1106,7 @@ const DATA = [
   {card:"StanChart Visa Infinite", bank:"StanChart", category:"Local General Spending", mpd:1.4, cap:"No cap", remarks:"Min S$2K total spend/s.month, otherwise 1 mpd"},
   {card:"DBS Altitude Card", bank:"DBS", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:"AMEX / Visa"},
   {card:"DBS Chromo Card", bank:"DBS", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:""},
+  {card:"Trust Freedom Card", bank:"Trust", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:"Select Miles rewards mode"},
   {card:"Citi Prestige Card", bank:"Citi", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:"Up to 0.06/0.12 mpd extra from relationship bonus"},
   {card:"OCBC 90°N Card", bank:"OCBC", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:"MC / Visa"},
   {card:"OCBC VOYAGE Card", bank:"OCBC", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:""},
@@ -1120,11 +1122,10 @@ const DATA = [
   {card:"AMEX KrisFlyer Ascend", bank:"AMEX", category:"Local General Spending", mpd:1.5, cap:"No cap", remarks:"Effective 1 Nov 26"},
   {card:"AMEX KrisFlyer Credit Card", bank:"AMEX", category:"Local General Spending", mpd:1.3, cap:"No cap", remarks:"Effective 1 Nov 26"},
   {card:"HSBC Visa Infinite", bank:"HSBC", category:"Local General Spending", mpd:1, cap:"No cap", remarks:"Step-up earn rates have been sunset"},
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Local General Spending", mpd:1, cap:"S$1K/c.month", remarks:"0.4 mpd after cap"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Local General Spending", mpd:1, cap:"S$2K/c.month", remarks:"0.4 mpd after cap. Requires S$5K SGD average daily balance in previous month"},
 
   // ===== FOREIGN CURRENCY GENERAL SPENDING =====
   {card:"DCS Imperium Card", bank:"DCS", category:"Foreign Currency Spending", mpd:4, cap:"No cap", remarks:"Min S$4K FCY spend/c.month"},
-  {card:"Amaze + Citi Rewards", bank:"Citi", category:"Foreign Currency Spending", mpd:4, cap:"S$1K/s.month", remarks:"Excludes travel and mobile wallet"},
   {card:"Maybank XL Rewards Card", bank:"Maybank", category:"Foreign Currency Spending", mpd:4, cap:"S$1K/c.month", remarks:"Min S$500/c.month"},
   {card:"UOB Visa Signature", bank:"UOB", category:"Foreign Currency Spending", mpd:4, cap:"S$1.2K/s.month", remarks:"Min S$1K FCY spend/s.month"},
   {card:"StanChart Beyond Card", bank:"StanChart", category:"Foreign Currency Spending", mpd:4, cap:"No cap", remarks:"Regular: 3 mpd, PB: 3.5 mpd, PP: 4 mpd"},
@@ -1136,7 +1137,7 @@ const DATA = [
   {card:"Maybank Horizon Visa Signature", bank:"Maybank", category:"Foreign Currency Spending", mpd:2.8, mpdDisplay:"2.8 / 3.2", cap:"No cap", remarks:"Min S$800 eligible spend/c.month, otherwise 1.2 mpd. 3.2 mpd in CNY/HKD/IDR/JPY/MYR/TWD/KRW/THB from 1 Nov 26 to 31 Jan 27, online or in person; 2.8 mpd in other FCY. Education, insurance, medical, rental and professional services do not count towards min spend"},
   {card:"HSBC Premier Mastercard", bank:"HSBC", category:"Foreign Currency Spending", mpd:2.76, cap:"No cap", remarks:""},
   {card:"HSBC TravelOne Card", bank:"HSBC", category:"Foreign Currency Spending", mpd:2.4, cap:"No cap", remarks:""},
-  {card:"UOB PRVI Miles", bank:"UOB", category:"Foreign Currency Spending", mpd:2.4, cap:"No cap", remarks:"3 mpd if in IDR, MYR, THB, VND. AMEX/MC/Visa"},
+  {card:"UOB PRVI Miles", bank:"UOB", category:"Foreign Currency Spending", mpd:2.4, cap:"No cap", remarks:"3 mpd in IDR, MYR, THB, VND. 5 mpd for eligible in-person overseas dining/shopping 18 Nov–31 Dec 26; registration and S$1,500 eligible spend required, 8,000 bonus miles cap shared across currencies"},
   {card:"UOB Reserve Card", bank:"UOB", category:"Foreign Currency Spending", mpd:2.4, cap:"No cap", remarks:""},
   {card:"UOB Visa Infinite Metal Card", bank:"UOB", category:"Foreign Currency Spending", mpd:2.4, cap:"No cap", remarks:""},
   {card:"DBS Treasures AMEX", bank:"DBS", category:"Foreign Currency Spending", mpd:2.4, cap:"No cap", remarks:""},
@@ -1159,7 +1160,8 @@ const DATA = [
   {card:"AMEX PPS Credit Card", bank:"AMEX", category:"Foreign Currency Spending", mpd:1.5, mpdDisplay:"1.5 / 2", cap:"No cap", remarks:"PPS Club members only. Effective 1 Nov 26. First S$3,800 FCY/c.month earns 1.5 mpd; only FCY spend above that earns 2 mpd. SGD spend does not count towards threshold"},
   {card:"AMEX KrisFlyer Ascend", bank:"AMEX", category:"Foreign Currency Spending", mpd:1.5, cap:"No cap", remarks:"Effective 1 Nov 26"},
   {card:"AMEX KrisFlyer Credit Card", bank:"AMEX", category:"Foreign Currency Spending", mpd:1.3, cap:"No cap", remarks:"Effective 1 Nov 26"},
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Foreign Currency Spending", mpd:1, cap:"S$2K/c.month", remarks:"No FCY fees. 0.4 mpd after cap"},
+  {card:"Trust Freedom Card", bank:"Trust", category:"Foreign Currency Spending", mpd:1.3, cap:"No cap", remarks:"Select Miles rewards mode. No FCY transaction fee"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Foreign Currency Spending", mpd:1, cap:"S$2K/c.month", remarks:"No FCY fees. 0.4 mpd after cap. Requires S$5K SGD average daily balance in previous month"},
 
   // ===== AIR TICKETS =====
   {card:"DBS Woman's World Card", bank:"DBS", category:"Air Tickets", mpd:4, cap:"S$1K/c.month", remarks:""},
@@ -1173,11 +1175,6 @@ const DATA = [
   {card:"AMEX KrisFlyer Ascend", bank:"AMEX", category:"Air Tickets", mpd:2, cap:"No cap", remarks:"SIA & Scoot only"},
   {card:"AMEX KrisFlyer Credit Card", bank:"AMEX", category:"Air Tickets", mpd:2, cap:"No cap", remarks:"SIA & Scoot only"},
   {card:"AMEX Platinum Charge", bank:"AMEX", category:"Air Tickets", mpd:1.56, cap:"No cap", remarks:"SIA & Scoot only"},
-
-  // ===== AMAZE =====
-  {card:"Citi Rewards Card", bank:"Citi", category:"Amaze", mpd:4, cap:"S$1K/s.month", remarks:"Excludes travel transactions"},
-  {card:"Maybank XL Rewards Card", bank:"Maybank", category:"Amaze", mpd:4, cap:"S$1K/c.month", remarks:"Min S$500. Dining, shopping, entertainment, travel"},
-  {card:"OCBC Rewards Card", bank:"OCBC", category:"Amaze", mpd:4, cap:"S$1.1K/c.month", remarks:"Clothes, bags, shoes and shopping"},
 
   // ===== ATOME =====
   {card:"Citi Rewards Card", bank:"Citi", category:"Atome", mpd:4, cap:"S$1K/s.month", remarks:"Online only (Atome is online by nature)"},
@@ -1199,13 +1196,13 @@ const DATA = [
   {card:"Maybank Horizon Visa Signature", bank:"Maybank", category:"Car Rental", mpd:2.8, mpdDisplay:"2.8 / 3.2", cap:"No cap", remarks:"FCY only. Min S$800 eligible spend/c.month, otherwise 1.2 mpd. 3.2 mpd in CNY/HKD/IDR/JPY/MYR/TWD/KRW/THB from 1 Nov 26 to 31 Jan 27; 2.8 mpd in other FCY"},
 
   // ===== FINANCIAL SERVICES (MCC 6211, 6513, 6540) =====
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Financial Services", mpd:1, cap:"S$1K/c.month", remarks:"Works with Syfe (MCC 6211). 0.4 mpd after cap"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Financial Services", mpd:1, cap:"S$2K/c.month", remarks:"Works with Syfe (MCC 6211). 0.4 mpd after cap. Requires S$5K SGD average daily balance in previous month"},
   {card:"DBS Altitude Card", bank:"DBS", category:"Financial Services", mpd:1.3, cap:"No cap", remarks:"MCC 6513 rental via CardUp may work but base points excluded since Dec 2025"},
   {card:"DBS Vantage Card", bank:"DBS", category:"Financial Services", mpd:1.4, cap:"No cap", remarks:"MCC 6513 rental via CardUp may work but base points excluded since Dec 2025"},
   {card:"Maybank Horizon Visa Signature", bank:"Maybank", category:"Financial Services", mpd:1.2, cap:"No cap", remarks:"MCC 6513 may earn under everyday spend. Min S$800/c.month"},
 
   // ===== CHARITABLE DONATIONS =====
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Charitable Donations", mpd:1, cap:"S$2K/c.month", remarks:"Card won't work for overseas charities. 0.4 mpd after cap"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Charitable Donations", mpd:1, cap:"S$2K/c.month", remarks:"Card won't work for overseas charities. 0.4 mpd after cap. Requires S$5K SGD average daily balance in previous month"},
   {card:"AMEX Centurion", bank:"AMEX", category:"Charitable Donations", mpd:0.78, cap:"No cap", remarks:""},
   {card:"AMEX Platinum Charge", bank:"AMEX", category:"Charitable Donations", mpd:0.63, cap:"No cap", remarks:""},
 
@@ -1223,7 +1220,7 @@ const DATA = [
   {card:"UOB Visa Infinite Metal Card", bank:"UOB", category:"Education", mpd:1.4, cap:"No cap", remarks:""},
   {card:"UOB Privilege Banking Card", bank:"UOB", category:"Education", mpd:1.2, cap:"No cap", remarks:""},
   {card:"Maybank Visa Infinite", bank:"Maybank", category:"Education", mpd:1.2, cap:"No cap", remarks:""},
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Education", mpd:1, cap:"S$2K/c.month", remarks:"0.4 mpd after cap"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Education", mpd:1, cap:"S$2K/c.month", remarks:"0.4 mpd after cap. Requires S$5K SGD average daily balance in previous month"},
 
   // ===== ENTERTAINMENT =====
   {card:"UOB Preferred Visa", bank:"UOB", category:"Entertainment", mpd:4, cap:"S$600/c.month", remarks:"Mobile contactless (Apple/Google Pay). Best for in-person ticket purchases"},
@@ -1262,7 +1259,7 @@ const DATA = [
   {card:"AMEX HighFlyer Card", bank:"AMEX", category:"Government Services", mpd:1.2, cap:"No cap", remarks:""},
   {card:"AMEX KrisFlyer Ascend", bank:"AMEX", category:"Government Services", mpd:1.5, cap:"No cap", remarks:""},
   {card:"AMEX KrisFlyer Credit Card", bank:"AMEX", category:"Government Services", mpd:1.3, cap:"No cap", remarks:""},
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Government Services", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with all other bill payments"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Government Services", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with other bill payments. Requires S$5K SGD average daily balance in previous month"},
 
   // ===== GROCERIES/SUPERMARKET =====
   {card:"DBS yuu Card", bank:"DBS", category:"Groceries/Supermarket", mpd:10, cap:"S$822/c.month", remarks:"For Cold Storage and Giant. Min S$800/c.month"},
@@ -1280,7 +1277,7 @@ const DATA = [
   {card:"AMEX HighFlyer Card", bank:"AMEX", category:"Hospitals", mpd:1.2, cap:"No cap", remarks:"Excludes public hospitals"},
   {card:"AMEX KrisFlyer Ascend", bank:"AMEX", category:"Hospitals", mpd:1.5, cap:"No cap", remarks:"Excludes public hospitals"},
   {card:"AMEX KrisFlyer Credit Card", bank:"AMEX", category:"Hospitals", mpd:1.3, cap:"No cap", remarks:"Excludes public hospitals"},
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Hospitals", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with all other bill payments"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Hospitals", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with other bill payments. Requires S$5K SGD average daily balance in previous month"},
 
   // ===== HOTELS =====
   {card:"Citi PremierMiles Card", bank:"Citi", category:"Hotels", mpd:10, mpdDisplay:"10 / 1.2", cap:"No cap", remarks:"10 mpd via Kaligo, 7.2 mpd via Agoda. Base 1.2 mpd for direct hotel bookings"},
@@ -1295,12 +1292,12 @@ const DATA = [
   {card:"Maybank Visa Infinite", bank:"Maybank", category:"Insurance Premiums", mpd:1.2, cap:"S$3K/c.month", remarks:""},
   {card:"AMEX KrisFlyer Ascend", bank:"AMEX", category:"Insurance Premiums", mpd:1.5, cap:"No cap", remarks:"Chubb only"},
   {card:"AMEX KrisFlyer Credit Card", bank:"AMEX", category:"Insurance Premiums", mpd:1.3, cap:"No cap", remarks:"Chubb only"},
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Insurance Premiums", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with all other bill payments"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Insurance Premiums", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with other bill payments. Requires S$5K SGD average daily balance in previous month"},
 
   // ===== KRIS+ =====
   {card:"DBS Woman's World Card", bank:"DBS", category:"Kris+", mpd:4, cap:"S$1K/c.month", remarks:""},
-  {card:"Amaze + Citi Rewards", bank:"Citi", category:"Kris+", mpd:4, cap:"S$1K/s.month", remarks:"1% admin fee (min S$0.50) for SGD. No bonuses for naked Citi Rewards Card"},
   {card:"KrisFlyer UOB Credit Card", bank:"UOB", category:"Kris+", mpd:3, cap:"No cap", remarks:""},
+  {card:"Citi Rewards Card", bank:"Citi", category:"Kris+", mpd:0.4, cap:"No cap", remarks:"In-app Apple Pay and Google Pay do not earn the 4 mpd online bonus"},
 
   // ===== ONLINE TRANSACTIONS =====
   {card:"OCBC Rewards Card", bank:"OCBC", category:"Online Transactions", mpd:6, cap:"S$1K/c.month", remarks:"6 mpd for Shopee, Lazada, TikTok Shop, Taobao (till 31 Mar 27). 4 mpd other online, cap S$1.1K/c.month"},
@@ -1321,7 +1318,7 @@ const DATA = [
 
   // ===== PHARMACIES =====
   {card:"DBS yuu Card", bank:"DBS", category:"Pharmacies", mpd:10, cap:"S$822/c.month", remarks:"For Guardian. Min S$800/c.month"},
-  {card:"OCBC Rewards Card (Watsons promo)", bank:"OCBC", category:"Pharmacies", mpd:6, cap:"S$1.1K/c.month", remarks:"Watsons only, till 31 Mar 27. Online + offline. Avoid Amaze (overseas)"},
+  {card:"OCBC Rewards Card (Watsons promo)", bank:"OCBC", category:"Pharmacies", mpd:6, cap:"S$1K/c.month", remarks:"Watsons only, till 31 Mar 27. Online + offline; 4 mpd up to S$1,110, then 0.4 mpd. Regular bonus cap shared with eligible shopping"},
   {card:"OCBC Rewards Card", bank:"OCBC", category:"Pharmacies", mpd:4, cap:"S$1.1K/c.month", remarks:"Guardian, Unity (whitelist, not MCC 5912)"},
   {card:"HSBC Revolution Card", bank:"HSBC", category:"Pharmacies", mpd:4, cap:"S$1K/c.month", remarks:""},
   {card:"UOB Lady's Card & Lady's Solitaire", bank:"UOB", category:"Pharmacies", mpd:4, cap:"S$1K/c.month (Lady's), S$750/c.month (Solitaire)", remarks:"Beauty & Wellness must be chosen as bonus category"},
@@ -1338,7 +1335,7 @@ const DATA = [
 
   // ===== SHOPPING =====
   {card:"HSBC Revolution Card", bank:"HSBC", category:"Shopping", mpd:4, cap:"S$1K/c.month", remarks:"38 MCCs"},
-  {card:"UOB Preferred Visa", bank:"UOB", category:"Shopping", mpd:4, cap:"S$600/c.month", remarks:"Online only. 36 MCCs"},
+  {card:"UOB Preferred Visa", bank:"UOB", category:"Shopping", mpd:4, cap:"S$600/c.month", remarks:"37 eligible online MCCs; separate S$600/c.month cap for in-store mobile contactless payments"},
   {card:"Maybank XL Rewards Card", bank:"Maybank", category:"Shopping", mpd:4, cap:"S$1K/c.month", remarks:"Min S$500/c.month. 13 MCCs"},
   {card:"OCBC Rewards Card", bank:"OCBC", category:"Shopping", mpd:4, cap:"S$1.1K/c.month", remarks:"13 MCCs. 6 mpd for Watsons, Shopee, Lazada, TikTok Shop, Taobao (till 31 Mar 27)"},
   {card:"Citi Rewards Card", bank:"Citi", category:"Shopping", mpd:4, cap:"S$1K/s.month", remarks:"Offline retail (11 MCCs: dept stores, clothing, bags, shoes). All other categories require online payment"},
@@ -1351,7 +1348,7 @@ const DATA = [
   {card:"Citi Rewards Card", bank:"Citi", category:"Telco Bills", mpd:4, cap:"S$1K/s.month", remarks:"Must be paid online or via app. No points for recurring CC payment"},
 
   // ===== UTILITIES =====
-  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Utilities", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with all other bill payments"},
+  {card:"Chocolate Visa Card", bank:"Chocolate", category:"Utilities", mpd:1, cap:"300 Max Miles/c.month", remarks:"Cap shared with other bill payments. Requires S$5K SGD average daily balance in previous month"},
 ];
 
 // ============================================================
@@ -1465,6 +1462,10 @@ const allBanks = [...new Set(DATA.map(d => d.bank))].sort();
 
 let activeTab = localStorage.getItem('milesTab') || 'category';
 let selectedCategory = localStorage.getItem('milesSelectedCategory') || null;
+if (selectedCategory === 'Amaze') {
+  selectedCategory = null;
+  localStorage.removeItem('milesSelectedCategory');
+}
 let selectedCard = localStorage.getItem('milesSelectedBank') || null;
 
 function toggleDarkMode() {
@@ -1919,6 +1920,10 @@ try {
   if (advisorRemember) {
     const saved = localStorage.getItem('advisorSelectedCards');
     if (saved) advisorSelectedCards = new Set(JSON.parse(saved));
+    if (advisorSelectedCards.delete('Amaze + Citi Rewards')) {
+      advisorSelectedCards.add('Citi Rewards Card');
+      localStorage.setItem('advisorSelectedCards', JSON.stringify([...advisorSelectedCards]));
+    }
   }
 } catch(e) {}
 
